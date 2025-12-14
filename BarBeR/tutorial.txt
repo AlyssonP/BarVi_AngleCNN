@@ -1,0 +1,5 @@
+# Gerar anotações coco
+python3 ./BarBeR/python/generate_coco_annotations.py -c ./BarBeR/config/generate_coco_annotations_config.yaml -k 0
+
+# Convertendo anotações coco para yolo
+python3 ./BarBeR/python/convert_coco_to_yolo.py -c ./BarBeR_Dataset/Annotations/COCO/ -o "./datasets/00_dataset/"

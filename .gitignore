@@ -1,0 +1,6 @@
+venv
+__pycache__
+
+BarBeR_Dataset/Annotations
+BarBeR_Dataset/dataset
+datasets/*/

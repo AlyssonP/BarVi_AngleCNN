@@ -1,0 +1,22 @@
+
+#k_folds: 0  #Number of dataset subdivision when using K-fold validation. If 1 or less, no k-fold
+validation: True #Adds validation split
+train_val_test_split: [0.6, 0.1, 0.3]
+vgg_annotations_path: "./BarBeR_Dataset/Annotations/VIA/"
+annotation_files: [ #Use empty list if you want to consider all json files in the folder
+    "Artelab Extended.json",
+    "Artelab.json",
+    "Bodnar.json",
+    "Deal Kaist.json",
+    "Dubska.json",
+    "InventBar.json",
+    "Muenster.json",
+    "Open Food Facts.json",
+    "ParcelBar.json",
+    "SKUU DSP Lab.json",
+    "Szentandrasi-Dubska QR.json",
+    "ZVZ-real.json"
+]
+output_path: "./BarBeR_Dataset/Annotations/COCO/"
+images_path: "./BarBeR_Dataset/dataset/images/"
+salt: "" #Files are split into train and test set depending on their name. Adding salt (must be a string) is equivalent to changing the seed of the random split
